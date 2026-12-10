@@ -2,11 +2,11 @@
 
 # Minhal Zubair
 
-### Software Developer · Data & Cloud Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&lines=Software+Developer;Exploring+Data+Engineering;Building+Practical+Projects" alt="Software Developer · Exploring Data Engineering · Building Practical Projects" />
 
 Building practical software, exploring data engineering, and learning cloud technologies.
 
-[GitHub](https://github.com/Minhal-Zubair) · [Followers](https://github.com/Minhal-Zubair?tab=followers)
+[![GitHub](https://img.shields.io/badge/GitHub-Minhal--Zubair-181717?style=flat&logo=github)](https://github.com/Minhal-Zubair)
 
 </div>
 
@@ -22,23 +22,23 @@ Building practical software, exploring data engineering, and learning cloud tech
 
 ## Tech Stack
 
-**Languages:** Python · Java · Kotlin · C · C++ · JavaScript · TypeScript · PHP  
-**Frameworks & tools:** Laravel · Android Studio · Node.js · Docker · Git · GitHub · Linux · VS Code  
-**Databases:** MySQL · PostgreSQL · SQLite
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,c,cpp,js,ts,php,laravel,nodejs,docker,git,github,linux,mysql,postgres&perline=8" alt="Python, Java, Kotlin, C, C++, JavaScript, TypeScript, PHP, Laravel, Node.js, Docker, Git, GitHub, Linux, MySQL, and PostgreSQL" />
+</p>
 
 ## Featured Projects
 
-| Project | Description | Technology |
+| Project | What it does | Tech |
 | --- | --- | --- |
-| [AirQualityMonitoring](https://github.com/Minhal-Zubair/AirQualityMonitoring) | Data-driven application for monitoring and analyzing air quality. | Python |
-| [Smart-Resume-Analyzer](https://github.com/Minhal-Zubair/Smart-Resume-Analyzer) | Intelligent resume analysis and matching project. | TypeScript |
+| [AirQualityMonitoring](https://github.com/Minhal-Zubair/AirQualityMonitoring) | Monitors and analyzes air-quality data. | Python |
+| [Smart-Resume-Analyzer](https://github.com/Minhal-Zubair/Smart-Resume-Analyzer) | Analyzes resumes and supports candidate matching. | TypeScript |
 | [DPMS](https://github.com/Minhal-Zubair/DPMS) | Project management and development system. | JavaScript |
-| [PHP-LMS-Laravel](https://github.com/Minhal-Zubair/PHP-LMS-Laravel) | Laravel-based learning management system. | PHP · Laravel |
-| [fyp-slides](https://github.com/Minhal-Zubair/fyp-slides) | Presentation and final-year project showcase. | Web |
+| [PHP-LMS-Laravel](https://github.com/Minhal-Zubair/PHP-LMS-Laravel) | Learning management system built with Laravel. | PHP · Laravel |
+| [fyp-slides](https://github.com/Minhal-Zubair/fyp-slides) | Final-year project presentation and showcase. | Web |
 
-## GitHub
+## Find Me on GitHub
 
-[View my repositories and activity](https://github.com/Minhal-Zubair?tab=repositories)
+[Explore my repositories and activity →](https://github.com/Minhal-Zubair?tab=repositories)
 
 ---
 
