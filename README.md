@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi there, I'm Minhal-Zubair 👋</h1>
+  <p><b>Software Developer • Data & Cloud Enthusiast • Open Source Builder</b></p>
 
-<!--
-**Minhal-Zubair/Minhal-Zubair** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- Profile Views & Social Badges -->
+  <p>
+    <img src="https://komarev.com" alt="Profile Views" />
+    <a href="https://github.com">
+      <img src="https://shields.io" alt="GitHub Followers" />
+    </a>
+  </p>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Statistics
+
+<div align="center">
+  <img height="180em" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="180em" src="https://vercel.app" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</div>
+
+---
+
+### 📈 Contribution Activity Graph
+
+<div align="center">
+  <a href="https://github.com">
+    <img src="https://vercel.app" alt="Activity Graph" />
+  </a>
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://vercel.app" alt="GitHub Trophies" />
+</div>
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</div>
