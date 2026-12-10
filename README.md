@@ -1,19 +1,34 @@
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=180&section=header&text=MINHAL%20ZUBAIR&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20%7C%20Data%20%26%20Cloud&descSize=16&descAlignY=62" width="100%" alt="Minhal Zubair"/>
+# MINHAL ZUBAIR
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Exploring+Data+Engineering;Building+Practical+Applications;Always+Learning+New+Technologies" alt="Typing animation"/>
+### Software Developer | Data & Cloud Enthusiast
+
+<p>
+  Building practical software solutions and exploring
+  data engineering, distributed systems and modern technologies.
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Software+Development;Python+%26+Java;Big+Data+%26+Apache+Spark;Always+Learning+and+Building" alt="Typing animation"/>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Minhal-Zubair&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
-<a href="https://github.com/Minhal-Zubair?tab=followers"><img src="https://img.shields.io/github/followers/Minhal-Zubair?style=flat-square&color=2563EB" alt="Followers"/></a>
+<a href="https://github.com/Minhal-Zubair?tab=followers">
+<img src="https://img.shields.io/github/followers/Minhal-Zubair?style=flat-square&color=2563EB&label=FOLLOWERS" alt="Followers"/>
+</a>
 
-<a href="https://github.com/Minhal-Zubair"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+<a href="https://github.com/Minhal-Zubair">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub"/>
+</a>
 
 </div>
+
+---
+
 
 ---
 
