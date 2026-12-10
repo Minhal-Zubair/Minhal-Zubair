@@ -74,10 +74,13 @@ Software development enthusiast interested in building practical applications an
 ## Contribution Activity
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Minhal-Zubair&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Minhal-Zubair&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="Minhal Zubair GitHub Contribution Activity"
+  />
 </div>
+
 
 ---
 
