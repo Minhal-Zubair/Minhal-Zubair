@@ -81,13 +81,17 @@ Software development enthusiast interested in building practical applications an
 
 ---
 
-## GitHub Achievements
+
+<h2 align="center">GitHub Achievements</h2>
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Minhal-Zubair&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2" width="100%" alt="GitHub Trophies"/>
-
+  <img
+    src="https://icon.mzrdev.com/trophy?username=Minhal-Zubair"
+    width="100%"
+    alt="GitHub Achievements"
+  />
 </div>
+
 
 ---
 
